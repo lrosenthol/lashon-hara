@@ -13,3 +13,6 @@
 # Word / Office temp files
 ~$*
 *.tmp
+
+# Local setup scripts (contain credentials — never commit)
+push-to-github.sh
